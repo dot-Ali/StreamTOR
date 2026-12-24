@@ -61,8 +61,9 @@ struct ActiveTorrent {
 }
 
 pub struct TorrentEngine {
-    rt: Runtime,
-    session: Arc<Session>,
+    // Both are `Option` so `Drop` can move them out and stop them in order.
+    rt: Option<Runtime>,
+    session: Option<Arc<Session>>,
     cache_dir: PathBuf,
     shared: SharedTorrent,
     active: Option<ActiveTorrent>,
@@ -97,8 +98,8 @@ impl TorrentEngine {
         let port = http_server::spawn(&rt, shared.clone())?;
 
         Ok(Self {
-            rt,
-            session,
+            rt: Some(rt),
+            session: Some(session),
             cache_dir,
             shared,
             active: None,
@@ -112,6 +113,14 @@ impl TorrentEngine {
         self.server_port
     }
 
+    fn runtime(&self) -> &Runtime {
+        self.rt.as_ref().expect("engine runtime is gone")
+    }
+
+    fn session(&self) -> &Arc<Session> {
+        self.session.as_ref().expect("engine session is gone")
+    }
+
     /// Read the file list of a torrent without leaving anything downloaded.
     pub fn inspect(&mut self, magnet: &str) -> Result<Vec<FileEntry>> {
         self.reset()?;
@@ -122,9 +131,9 @@ impl TorrentEngine {
         }
 
         // Nothing downloads while the episode list is open.
-        let session = self.session.clone();
+        let session = self.session().clone();
         let pause_handle = handle.clone();
-        let _ = self.rt.block_on(async move { session.pause(&pause_handle).await });
+        let _ = self.runtime().block_on(async move { session.pause(&pause_handle).await });
 
         self.active = Some(ActiveTorrent {
             magnet: magnet.trim().to_string(),
@@ -156,10 +165,10 @@ impl TorrentEngine {
                 .as_ref()
                 .map(|active| active.handle.clone())
                 .ok_or_else(|| anyhow!("no active torrent"))?;
-            let session = self.session.clone();
+            let session = self.session().clone();
             let mut only_files = HashSet::new();
             only_files.insert(file_index);
-            self.rt.block_on(async move {
+            self.runtime().block_on(async move {
                 session.unpause(&handle).await?;
                 session.update_only_files(&handle, &only_files).await
             })?;
@@ -218,7 +227,7 @@ impl TorrentEngine {
         magnet: &str,
         only_files: Option<Vec<usize>>,
     ) -> Result<Arc<ManagedTorrent>> {
-        let session = self.session.clone();
+        let session = self.session().clone();
         let magnet = magnet.trim().to_string();
         if !magnet.starts_with("magnet:") {
             return Err(anyhow!("not a magnet link"));
@@ -231,7 +240,7 @@ impl TorrentEngine {
             ..Default::default()
         };
 
-        self.rt.block_on(async move {
+        self.runtime().block_on(async move {
             let response = session
                 .add_torrent(AddTorrent::from_url(magnet), Some(opts))
                 .await?;
@@ -246,9 +255,9 @@ impl TorrentEngine {
     fn clear_active(&mut self) {
         if let Some(active) = self.active.take() {
             let id = TorrentIdOrHash::Hash(active.handle.info_hash());
-            let session = self.session.clone();
+            let session = self.session().clone();
             let _ = self
-                .rt
+                .runtime()
                 .block_on(async move { session.delete(id, true).await });
         }
         if let Ok(mut guard) = self.shared.lock() {
@@ -273,9 +282,12 @@ impl TorrentEngine {
 impl Drop for TorrentEngine {
     fn drop(&mut self) {
         self.clear_active();
-        let session = self.session.clone();
-        let _ = self.rt.block_on(async move { session.stop().await });
-        self.rt.shutdown_timeout(Duration::from_secs(2));
+        let Some(rt) = self.rt.take() else { return };
+        if let Some(session) = self.session.take() {
+            // Stop the session, then drop it before the runtime goes away.
+            let _ = rt.block_on(async move { session.stop().await });
+        }
+        rt.shutdown_timeout(Duration::from_secs(2));
     }
 }
 

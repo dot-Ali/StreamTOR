@@ -373,7 +373,7 @@ private fun trackLabelOf(format: Format, index: Int): String {
     val parts = ArrayList<String>()
     if (name != null) parts.add(name)
     if (format.channelCount > 2) parts.add("${format.channelCount}ch")
-    if (format.forced) parts.add("forced")
+    if (format.selectionFlags and C.SELECTION_FLAG_FORCED != 0) parts.add("forced")
     return parts.joinToString(" · ").ifBlank { "Track ${index + 1}" }
 }
 

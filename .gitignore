@@ -20,3 +20,6 @@ rust-engine/target/
 __pycache__/
 *.pyc
 .venv/
+
+# Built APKs (CI artifacts carry these).
+*.apk

@@ -14,7 +14,7 @@ class StreamTorApp : Application(), ImageLoaderFactory {
     override fun newImageLoader(): ImageLoader =
         ImageLoader.Builder(this)
             .memoryCache {
-                MemoryCache.Builder(this).maxSizeBytes(16L * 1024 * 1024).build()
+                MemoryCache.Builder(this).maxSizeBytes(16 * 1024 * 1024).build()
             }
             .bitmapConfig(Bitmap.Config.RGB_565)
             .crossfade(true)
