@@ -21,9 +21,10 @@ android-tv-app/          Jetpack Compose TV app (Home, Details, Player)
 ## One-time setup
 
 1. Push this folder to a GitHub repository on branch `main`.
-2. Open `android-tv-app/app/src/main/java/com/app/streamer/data/CatalogRepository.kt`
-   and set `CATALOG_URL` to your own raw URL:
-   `https://raw.githubusercontent.com/OWNER/REPO/main/admin-scraper/catalog.json`.
+2. `CATALOG_URL` in
+   `android-tv-app/app/src/main/java/com/app/streamer/data/CatalogRepository.kt`
+   already points at `https://raw.githubusercontent.com/dot-Ali/StreamTOR/main/admin-scraper/catalog.json`.
+   Change `dot-Ali/StreamTOR` only if you fork the project.
 3. Add seed site URLs to `admin-scraper/seed_urls.txt` and search terms to
    `admin-scraper/apibay_queries.txt`, then commit. The catalog workflow starts on push.
 4. Run **Actions → build-android-apk → Run workflow**, then download the
