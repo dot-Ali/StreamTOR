@@ -1,0 +1,16 @@
+# StreamTOR apibay search terms
+#
+# One search term per line. Each term is sent to
+#   https://apibay.org/q.php?q=<TERM>&cat=<CATEGORY_ID>
+# once for every category ID in config.json (201, 202, 205, 207, 208).
+# Lines that start with # are ignored.
+#
+# The terms in config.json ("1080p", "2160p", "720p") are always used.
+# Add more terms here, for example:
+#
+# Inception
+# Breaking Bad
+# tt1375666
+#
+# An IMDb ID also works as a term. Items returned without an IMDb ID are
+# logged to unmatched.log and skipped, because the catalog is keyed by IMDb ID.

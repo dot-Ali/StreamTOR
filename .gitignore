@@ -1,0 +1,22 @@
+# Local scratch space (tests, logs, caches).
+.tmp/
+
+# Android / Gradle build output.
+android-tv-app/.gradle/
+android-tv-app/build/
+android-tv-app/app/build/
+local.properties
+*.iml
+.idea/
+captures/
+
+# Native libraries are cross-compiled in CI, never committed.
+android-tv-app/app/src/main/jniLibs/
+
+# Rust build output.
+rust-engine/target/
+
+# Python.
+__pycache__/
+*.pyc
+.venv/

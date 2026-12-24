@@ -1,0 +1,20 @@
+{
+  "max_pages_per_seed": 3,
+  "request_delay_sec": 1.0,
+  "request_timeout_sec": 15,
+  "user_agent": "StreamTOR-CatalogBot/1.0 (+https://github.com/)",
+  "post_url_regex": "^https?://[^/]+/(?!page/|category/|tag/|author/|wp-content/|wp-admin/|login|search|feed)[a-zA-Z0-9._-]+/?$",
+  "apibay": {
+    "enabled": true,
+    "api_base": "https://apibay.org",
+    "categories": ["201", "202", "205", "207", "208"],
+    "queries": ["1080p", "2160p", "720p"],
+    "max_results_per_query": 100,
+    "min_seeders": 1,
+    "max_new_items_per_run": 300,
+    "request_delay_sec": 1.5,
+    "retry_delay_sec": 10,
+    "resolve_missing_imdb": true,
+    "cinemeta_search_url": "https://v3-cinemeta.strem.io/catalog/{type}/top/search={query}.json"
+  }
+}

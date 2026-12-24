@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 320x180 TV launcher banner: dark panel, red play mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path
+        android:fillColor="#0F0F0F"
+        android:pathData="M0,0h320v180h-320z" />
+    <path
+        android:fillColor="#E50914"
+        android:pathData="M126,54 L186,90 L126,126 Z" />
+    <path
+        android:fillColor="#EDEDED"
+        android:pathData="M206,60h66v10h-66z M206,84h52v10h-52z M206,108h40v10h-40z" />
+</vector>

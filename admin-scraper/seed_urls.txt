@@ -1,0 +1,10 @@
+# StreamTOR seed URLs
+#
+# One top-level listing or category URL per line. No login is required.
+# Lines that start with # are ignored.
+# Pagination (/page/2, ?page=2, rel="next") is followed automatically,
+# up to max_pages_per_seed pages per seed.
+#
+# Examples (remove the # to use, and replace with your own sites):
+# https://example.com/movies
+# https://example.com/series
