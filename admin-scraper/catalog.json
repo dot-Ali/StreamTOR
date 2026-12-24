@@ -1,5 +1,2724 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T00:00:00Z",
-  "items": []
+  "updated_at": "2026-12-24T02:15:37Z",
+  "items": [
+    {
+      "imdb_id": "tt0033563",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:773f6f47e9414f3500fc8430b2d52b8195170e49&dn=Dumbo.1941.1080p.Bluray.DTS.x264-NL%20Subs%20Language%20NL-ENG%20%20DD5.1&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0068646",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:5e915039c619366e490d08db3ffed21f3a3ae84a&dn=The%20Godfather%20%281972%29%201080p%20BrRip%20x264%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0071562",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:b27022d09bc067d46bbdb65ae62348ab3f21c727&dn=The%20Godfather%20Part%20II%20%281974%29%20720p%20BrRip%20x264%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0072448",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:9b9ebcff3503034283137070b22b6c3ddacc3232&dn=%5BGR%20HARDSUBBED%5D%20Zorro.1975.DVDRip.720p.x264-GRRiPS&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0073580",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:ffa777585b2598ffc8428cd38a177436c00c660c&dn=The%20Passenger%20%281975%29%20%5BBluRay%5D%20%5B1080p%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0077651",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:449a8e37b673a1d9dce4b43b2435e640f19a142d&dn=Halloween.1978.1080p.REMUX.UNCUT.ENG.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0095016",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:e5ff31459e8af9479019c883ce5cfd056bf85f55&dn=Die.Hard.1988.1080p.REMUX.ENG.RUS.POR.POL.CZE.THAI.HUN.CHI.TUR.ITA.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0096697",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S38E11 (1080p)",
+          "season": 38,
+          "episode": 11,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:55797f8b1328693e3a9dfb22cea21c7deafe49f7&dn=The%20Simpsons%20S38E11%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S38E12 (1080p)",
+          "season": 38,
+          "episode": 12,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:952c4e240b1fb5b29d9841d56950f4781ca91b10&dn=The%20Simpsons%20S38E12%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S38E12 (1080p)",
+          "season": 38,
+          "episode": 12,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:a531e8e5707b3c8e28e79018c43cd0dbdf3e6ba1&dn=The%20Simpsons%20S38E12%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0099423",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:b8f07bfb322fd2a1a10bbbba5091f2259b284a6c&dn=Die.Hard.2.1990.1080p.REMUX.ENG.RUS.THAI.POL.HUN.CZE.ITA.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0099685",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:31038c2475f846ec3dd0e20790bc5f1888673cfd&dn=Goodfellas.1990.1080p.REMUX.ENG.FRE.GER.POR.CZE.HUN.POL.TUR.JAP.RUS.THAI.ITA.LAT&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0099785",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:5fefac61c0f42ffc43946b3379a540d1a38f6480&dn=Home%20Alone%20%281990%29%201080p%20BrRip%20x264%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:67de2bb3b3add41c7395d5b379b5ffa18629540b&dn=Home%20Alone%201990%20REMASTERED%201080p%20BluRay%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0101748",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:bdbb39e46eb64372dda8edb6ae0fef846caffb2e&dn=Dogfight.1991.720p.DVD.eng.mkv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0104431",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:3e96f357b98a8b78dafc8b6e6d07091ddcfdd064&dn=Home%20Alone%202%20Lost%20in%20New%20York%20%281992%29%201080p%20BrRip%20x264%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0105699",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:4aea02947545d5cfa6ed97588583f7051973541a&dn=Unlawful.Entry.1992.1080p.REMUX.DTS-HD.Master.DDP5.1.MKV-BEN.THE.MEN&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0105946",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:108ad697c64fe689a99c34edee0505c576139bb7&dn=Babylon%205%20-%202%20season%20%2801-22%29%201080p%20%28HD%20Rip%29&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:13a6010f5e60b873856dddaf10a6b01fc8ec2894&dn=Babylon%205%20-%203%20season%20%2801-22%29%201080p%20%28HD%20Rip%29&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:36c6400b8cfa4cbe964f95df46bfd352cfdf8836&dn=Babylon%205%20-%204%20season%20%2801-22%29%201080p%20%28HD%20Rip%29&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:fbffc8e78e9eca2ebf274e2ec527f3571aaab277&dn=Babylon%205%20-%205%20season%20%2801-22%29%201080p%20%28HD%20Rip%29&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0107688",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:55e40c1af2d800823bde279c8e17066f012ab3fb&dn=The%20Nightmare%20Before%20Christmas%201993%201080p%20BluRay%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0107692",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:f946e9c2c11f4465779262d0f87714bc0d52b0cd&dn=Ninja%20Scroll%20%281993%29%201080p%20HEVC%205.1&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0110357",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:1957368624b6ee89737f9876f9dc3a8cd794705a&dn=The%20Lion%20King%20%281994%29%20720p%20BluRay%20x264%20-%20500MB%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0110912",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:a3d91de22d7cb8a77812e1117c3f6b2248d94154&dn=Pulp.Fiction.1994.1080p.REMUX.ENG.RUS.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0116367",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:89d191ae4da643dbb2df407bd7f48addc49cd6b6&dn=From%20Dusk%20Till%20Dawn_%281995%29%5BH.264.AAC.1080p.HD%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0117060",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:c0c99e58b35722267876a7f9e8ac3f961d3d8caa&dn=Mission.Impossible.1996.1080p.REMUX.ENG.JAP.FRE.GER.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0118749",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:7cd5cf686cc6110b221686f890327e906dee2f6b&dn=Boogie.Nights.1997.1080p.REMUX.ENG.LATINO.Dolby.TrueHD.DDP5.1.MKV-BEN.THE.MEN&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0118842",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:95bd8c963dccb3f286ab82e9f489dd16d72757fb&dn=Chasing.Amy.1997.1080p.REMUX.ENG.ITA.RUS.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0118880",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:d9f868e42c585833240d54b0b9b2b22e395d5597&dn=Con-Air.1997.1080p.REMUX.ENG.RUS.CZE.POL.HUN.LATINO.PCM.5.1.DDP5.1&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0119934",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:4368f5fbab9a22752fa0487e69bf047caa0ffffd&dn=Without.Limits.1998.720p.DVD.eng.mkv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0120586",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:7487ec0e814e2d734a1139e578c87cc9e6049c30&dn=American.history.X.1999.1080p.REMUX.ENG.ITA.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0120737",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:94240b8e89974035555008274223f5a1c7f35fe9&dn=Lord.of.the.Rings.Fellowship.of.Ring.2001.EXTENDED.1080p.BluRay.&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0121955",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S29E01 (1080p)",
+          "season": 29,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:d5fdaf3c39607bb4a16d5e2a82018207fadddd89&dn=South%20Park%20S29E01%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S29E02 (1080p)",
+          "season": 29,
+          "episode": 2,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:8295bfa6a0e00727eba5ee12a3457fcfa8a64d1b&dn=South%20Park%20S29E02%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S29E03 (1080p)",
+          "season": 29,
+          "episode": 3,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:70afdb530dd7cd04d1c36e142cc523a56e738de8&dn=South%20Park%20S29E03%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S29E04 (1080p)",
+          "season": 29,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:7d04bf0099f0a547f42463b1973ffff0d63e4c1d&dn=South%20Park%20S29E04%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0123278",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:147f243d276e4ec5329ddb925dc5cc52b98f4ae3&dn=The%20Return%20of%20Spinal%20Tap%20%281992%29%20DVDRip%20720p%20MP4&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0133093",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:d7a46713eaee18c746b3254b7d1492a50fd9d6ce&dn=The%20Matrix%20%281999%29%201080p%20BrRip%20x264%20-%201.85GB%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:363bc6c534b1430c6758318d196ccd61db61b647&dn=The%20Matrix%20%281999%29%20720p%20BrRip%20x264%20-%20700mb%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0134847",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:8678f6c4c80d4b1b48efa0af6900249a34802a96&dn=FIXED%20Pitch.Black.HD-DVD.1080p.VC-1.DDPlus.5.1.EVO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0137523",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6210f1575c7fb9e05e40ce2fe31042c15bb87f19&dn=Fight.Club.1999.1080p.REMUX.ENG.ITA.HINDI.RUS.UKR.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0141842",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 1 (1080p)",
+          "season": 1,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:87773a30994884f2d5abef7cf1360cf19e91a3e6&dn=The.Sopranos.S01.1080p.BluRay.x265-&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0164334",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:4e342dc944952a09a6c807c313737eda1b172482&dn=Along.Came.A.Spider.2001.1080p.REMUX.ENG.HINDI.RUS.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0164393",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:6207c7f838bf1015fbb032ccbd1548898f3a766d&dn=Berserker.2004.720p&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0168856",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6854b4d43deeb940138156ec703706b258163477&dn=Help%20I%27m%20a%20Fish/Hj%26aelig%3Blp%20jeg%20er%20en%20fisk%20%282000%29%201080p&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0170016",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:73d24b3284225687a5da0ec6bc40382afd2d178b&dn=How%20the%20Grinch%20Stole%20Christmas%202000%201080p%20REMASTERED%201080p%20BluRay%20HEVC%20x265%205.1&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0172495",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:23b5bf12bdac0594267a1279f6dd701388e89b43&dn=Gladiator.2000.1080p.REMUX.ENG.RUS.FRE.HINDI.ITA.LATINO.DTS-HD.Master&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0190138",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:e4b8c8b1d6d76d554c41cf67275aaa8e372a4c3f&dn=The.Whole.Nine.Yards.2000.1080p.REMUX.ENG.RUS.DTS-HD.Master&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0206314",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:53e333c71f37ca3503537ddcbafef1d4c5de32bf&dn=Joy.Ride.2001.1080p.REMUX.ENG.RUS.LATINO.DTS-HD.Master.DDP5.1.MKV-BEN.THE.MEN&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0206512",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season Pack (1080p)",
+          "season": null,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:31b76ec6a39d230ed8b2ceb28073a52969700369&dn=SpongeBob%20SquarePants%20S18E04E05%20Imagine%20That%20The%20Family%20Worm%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-LAZY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0241025",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:f4f8347d34fb68d1d500938a1e92680d8c046bb4&dn=Vanity.Fair.2004.720p.DVD.eng.mkv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0250797",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:7e7d01361dd145f210dd92b57f02ce85c407776c&dn=Unfaithful.2002.1080p.REMUX.ENG.LATINO.POR.CZE.FRE.HUN.JAP.RUS.THAI.TUR&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0252277",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:ba0b7643fdd1b2c982abd954aada691f52cbb984&dn=Bichhoo%202000%20Hindi%20720p%20DvDRip%20x264%20DD%205.1%20ESub-Masti&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0266543",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:4aaf45e554fd279272da5e34b8fc85a0d97b9792&dn=Finding.Nemo.2003.1080p.REMUX.ENG.RUS.UKR.HINDI.ITA.LATINO-BEN.THE.MEN&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0276768",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:0306677c98853c4e4fa9016095bd44c845041f3f&dn=Alice%20in%20Chains%20-%20MTV%20Unplugged%20-%201080p%20-%2060%20FPS%20-%20Remastered&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0287963",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:eca70bbcc823e4c378d650c430715eacd20b22b6&dn=Secret%20Things%20%282002%29%20720p%20WEBRip%20%5BHindi-Dub%5D%20Dual-Audio%20x264%20-%201&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0305224",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:883ecf39af8f7d1a8691aae6019c699f4cefa966&dn=Anger.Management.2003.1080p.BluRay.REMUX.ENG.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0319343",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:e2d4b6034c1ead337ebe591c0f4ac16f34e3d320&dn=Elf.2003.1080p.BluRay.H264.AAC-GoodFilms%20%5BChristmas%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0330373",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:196cfbe40f9afa8866681ad5e73d159f50c580aa&dn=Harry%20Potter%20and%20the%20Goblet%20of%20Fire%20%282005%29%201080p%20BrRip%20x264%20-%202.&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0365929",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:b8485ef42d5f42f0cb44296c5be152cbc8189b8e&dn=Whiteout%20%20%282009%29%20%5BBDRemux%201080p%20VC-1%5D%5B%20Eng-AC3-Spa%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0387564",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:77a9466d88b19863c291c1bab2c9d9d847cc9af1&dn=Saw.2004.1080p.REMUX.REMASTERED.ENG.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0398808",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:277cb9fd4beb9996a13781e900ce4b876c6a293f&dn=Bridge%20to%20Terabithia%20%282007%29%20BDRip%20720p&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0427340",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:81c00c06ab6673aad5ea61455d8e6b0d41646d71&dn=Masters%20of%20the%20Universe%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0430105",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9c9147352e8512baa7fef6d2a6a94fb6b1a8c2ac&dn=Four%20Brothers%20%282005%29%20Bluray%201080p-x264&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0433035",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:513aec36aab7f4da2c670323babac05bccafa9ff&dn=Real.Steel.-.2011.-.BDRip.-.1080p.-.DTS.iTA.AC3.eNG.mkv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0435665",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:987d71401240ed2cdb1922f03002ba7218936518&dn=House%20of%20the%20Dead%202%20%282005%29%20DVDRip%20720p%20Dual%20Audio%20DD5.1ORG%5BHindi&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0443706",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9066287c315286fa9e173814fffd060fb13dda85&dn=Zodiac.2007.1080p.REMUX.ENG.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0444820",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:9524f2a53eb4b26bc396c5f9f81c07dfd9f34863&dn=Fareb%20%282005%29%20720p%20%281CD%29%20DvDScR%20x264%20AAC%20%7BTaRa%20%7D.mkv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0465494",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:8e3b2ae35955cfa0a475b861f383f8f6215cdf27&dn=Hitman.2007.1080p.REMUX.ENG.RUS.CZE.HUN.POL.ITA.LATINO.DTS-HD.Master&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0468569",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:a54926c2e07b0e5f0243954330b599b31c804f0b&dn=The%20Dark%20Knight%20%282008%29%201080p%20BluRay%20x264%20-%201.7GB%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0498399",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:4e65f5dbde1dda6644199bc7dade06a2552bb5a6&dn=We.Own.The.Night.2007.1080p.REMUX.ENG.RUS.LATINO.DTS-HD.Master.DDP5.1.&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0758713",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6fa89b2ad4133219222d4eb3dbe1eede0ca2ac8c&dn=Mr.And.Mrs.Smith.2005.1080p.REMUX.Directors.Cut.ENG.FRE.DTS-HD.Master.DDP5.1&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0829482",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:f9c0ce519410078ab14360425e4ad1b5a70a962e&dn=Superbad.1997.1080p.REMUX.Unrated.ENG.RUS.CZE.ITA.HUN.POL.HINDI.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0844708",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:42f85e0ee2897bdbaad48c99b6a19faaf55f88ab&dn=The.Last.House.On.The.Left.2009.1080p.REMUX.UNRATED.ENG.ITA.RUS.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt0985699",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:72ce2df05990b4641eed19730cc0935aa588ba8e&dn=Valkyrie.2008.1080p.REMUX.ENG.RUS.UKR.HUN.ITA.LATINO.DTS-HD.Master&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1013743",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:d36af9d6f71f9a2837c5b9cc8720caf82d081bb9&dn=Knight.And.Day.2010.1080p.REMUX.EXTENDED.ENG.LATINO.DTS-HD.Master.&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1022603",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:faf4d29e56e09588118832c2b6af0407cce6a708&dn=%28500%29%20Days%20of%20Summer%20%282009%29%20PAL%20%28Source%20720p%29%202Lions-Team&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1068956",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:9f5c92cc238e91203ae0ee10aba1b487545776f0&dn=Khuda%20Kay%20Liye%20%282007%29%20Pakistani%20720p%20DVDRip%20x264%20AAC%20%7B%20TaRa%20%7D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt10872600",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:8148c169c4b84048fcf8d44aaf275f82bc33829e&dn=Spider-Man%20No%20Way%20Home%20%282021%29%20%5B1080p%5D%20%5BBluRay%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt10986410",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S04E04 (1080p)",
+          "season": 4,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:f7e935f6461f71a3a082dcc54745d72412a4d6ed&dn=Ted%20Lasso%20S04E04%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E05 (1080p)",
+          "season": 4,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:9ab6157b5b68300855478884e53ea41d3612dd51&dn=Ted%20Lasso%20S04E05%20Riches%20of%20Embarrassment%201080p%20ATVP%20WEB-DL%20DDP5%201%20Atmos%20H%20264-FLUX&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E09 (1080p)",
+          "season": 4,
+          "episode": 9,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:ccd48d1198238ab09eee8563d26e515a0c3de4c7&dn=Ted%20Lasso%20S04E09%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt11041332",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S04E01 (1080p)",
+          "season": 4,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:82862188cd523c3f7737f2777e80a714ea31fc29&dn=Yellowjackets%20S04E01%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-playWEB&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E04 (1080p)",
+          "season": 4,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:839ebc9cbc7f25f59c2fb5a7fbb23f0415ae554a&dn=Yellowjackets%20S04E04%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E05 (1080p)",
+          "season": 4,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:717bf2cd3da0295b5b0c2574b7801cd212d11be0&dn=Yellowjackets%20S04E05%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E05 (1080p)",
+          "season": 4,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:a4b1e204d0c5d8c9306ba77fd00478bf4fa26411&dn=Yellowjackets%20S04E05%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt11198330",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S03E08 (1080p)",
+          "season": 3,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:b180e5f9bedb01cf3de1ffd4a8db9bca16315617&dn=House.of.the.Dragon.S03E08.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-FLUX&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt11378946",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:ce9b006a3233d944b15b92a53869f82b1a2db36a&dn=Michael%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1160419",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:ed0da850c273e3e15a819bdcbbf418bc85107ec8&dn=Dune%20%282021%29%20%5B1080p%5D%20%5BWEBRip%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1179904",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:558c612039eb3aae1bbe1525ade55affd4e134da&dn=Paranormal%20Activity%20Trilogy%202007-2011%20BluRay%20720p%20x264&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt11858890",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9cc4495fdc87785fcf031b6f261a36384c0b327f&dn=The.Creator.2023.1080p.REMUX.ENG.LATINO.DTS-HD.Master.DDP5.1.MKV-BEN.THE.MEN&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt12042730",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:1f50ce3716207c24e61a174d1468fb240b860f93&dn=Project%20Hail%20Mary%202026%201080p%20WEB%20Line%20AC3%20H264-DJT&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:3f2f600c7a5637de5adf972b053996e57f2b8b0d&dn=Project%20Hail%20Mary%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1212436",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:dcd6137438cb679577f052ee43346bb0854a5ea5&dn=The%20Back-Up%20Plan%20%282010%29%201080P%20x264%20AC3%2BDTS%20Eng-NL%20NLUPPER&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt12324366",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S03E01 (1080p)",
+          "season": 3,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:55b7012d3b4b3c88f25dcaff692d2d1bd7d21745&dn=Percy%20Jackson%20and%20the%20Olympians%20S03E01%20My%20Rescue%20Operation%20Goes%20Very%20Wrong%201080p%20DSNP%20WEB-DL%20DDP5%201%20Atmos&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S03E06 (1080p)",
+          "season": 3,
+          "episode": 6,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:045e461d57d24f05d0dcf7d051ae13cbf6a0d001&dn=Percy%20Jackson%20and%20the%20Olympians%20S03E06%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S03E07 (1080p)",
+          "season": 3,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:c6795fd8bc011f706219e671a4903ab58e1c0942&dn=Percy%20Jackson%20and%20the%20Olympians%20S03E07%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S03E08 (1080p)",
+          "season": 3,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:c6fe7cdf55b71a55477247e8bb1868072bd66e5b&dn=Percy%20Jackson%20and%20the%20Olympians%20S03E08%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt12590266",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 2 (1080p)",
+          "season": 2,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:a3e070f2220b8d5fdaa55e512aa89ced795878b3&dn=Cyberpunk.Edgerunners.S02.1080p.NF.WEB-DL.DUAL.DDP5.1.H.264-VARYG&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1319704",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:4ecf576c86603b507c91f692101c4e715f3c6072&dn=Chatroom%20%282010%29%20avchd%20%281080P%29%28DD5.1%20DTS%29%20NL%20SUBS%20TBS&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt13405778",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:09090bae754d5b192e4d0ecc7d5ee8b0a480a24f&dn=Insidious.The.Red.Door.2023.1080p.REMUX.ENG.ITA.RUS.UKR.HINDI.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1392170",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9c696f27070a6e9927bd165aa77e61108815f8b1&dn=The%20Hunger%20Games%20%282012%29%201080p%20BrRip%20x264%20-%202GB%20-YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1399103",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:9a55c04fbbd906456ce1b2d51a2102ff69a60370&dn=Transformers%20Dark%20of%20the%20moon%282011%29%28TS%20720p%20x264%29%28nl%20subs%29%20TBS&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt14173636",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:683c8e8ff89f488ecb0d1e3acf584a501a06c9dc&dn=The%20Invite%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1462764",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:0fd2c66870dfbf71ce315bc5a5e61dcee7b7a7e5&dn=Indiana.Jones.And.The.Dial.Of.Destiny.2023.1080p.REMUX.ENG.ITA.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt14688458",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S03E06 (1080p)",
+          "season": 3,
+          "episode": 6,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:92d8a3f6864911ef292b4be0dd5286406396d2b3&dn=Silo%20S03E06%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S03E07 (1080p)",
+          "season": 3,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:13d8cf1f5ff652b544ac4cabdb0d8a925b9cf43c&dn=Silo%20S03E07%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt15047880",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:e3ed889793d8a98b8080ecafdbf7ede30ab3889a&dn=Disclosure%20Day%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt15203646",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S02E04 (1080p)",
+          "season": 2,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:eb07ee385a9d630984e07216b0343c7629846a55&dn=Bad%20Monkey%20S02E04%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt15239678",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2770fe270845674966e184be60ed1be0fe494f3a&dn=Dune%20Part%20Two%20%282024%29%20%5B1080p%5D%20%5BWEBRip%5D%2088&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:b1caf2a9c5cabc705b056c06dc5365f1eaf4c098&dn=Dune.Part.Two.2024.1080p.WEBRip.1600MB.DD2.0.x264-GalaxyRG&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:c2f364ba7f59b22a1845b16fd8a1fc1783568f8b&dn=Dune%20Part%20Two%20%282024%29%20%5B1080p%5D%20%5BBluRay%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1536458",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:ac09c8ed7da131bbbdd42a1703a56c73f7146539&dn=The.Desert.of.Forbidden.Art.2010.720p.DVDRip.HEVC.Opus-MAPACHE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt15398776",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:491aa0e19cbdb03b100961db82315c08643a6139&dn=Oppenheimer.2023.1080p.BluRay.DD5.1.x264-GalaxyRG&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1628055",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:30d3f8af38c4fb79be14d9ca73032f095281387b&dn=Touchback.2011.720p.BluRay&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt16311594",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:d5beac0a4f81c1c0b0f3c99cd81391f685543619&dn=F1%20The%20Movie%202025%201080p%20WEB-DL%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt16358384",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S04E06 (1080p)",
+          "season": 4,
+          "episode": 6,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:43aeb023277b3f09b279b9eff8c79cbcbbdb58ad&dn=Tulsa%20King%20S04E06%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E07 (1080p)",
+          "season": 4,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:1e182ad62a966a115f6d2f8eb2b5a9ce6f0a38af&dn=Tulsa%20King%20S04E07%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E08 (1080p)",
+          "season": 4,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:24ab0d5a49613db48ca957d680033499acffd324&dn=Tulsa%20King%20S04E08%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E09 (1080p)",
+          "season": 4,
+          "episode": 9,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:5e64ed3daa837c6b39d7b8624abff922ae8a1d82&dn=Tulsa%20King%20S04E09%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S04E10 (1080p)",
+          "season": 4,
+          "episode": 10,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:b5461869ac2e0a5c074adbe134a93b08158c02d7&dn=Tulsa%20King%20S04E10%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1663202",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:cb076aed75fc2d8590558b4b44a272910453c9f5&dn=The.Revenant.2015.1080p.REMUX.ENG.RUS.UKR.ITA.LATINO.DTS-HD.Master.&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1703958",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:fa9255c8e4f82bf3acb35683eb40de39a49004b7&dn=Ek%20Main%20Aur%20Ekk%20Tu%20-%20DVDRip%20-%20720p%20-%20x264%20-%20%5BMTR%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1713476",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:91caddffe8e4d4c33d9fde4c1898a3aad88ac980&dn=The%20Bay%20%282012%29%20%28Sci-Fi%29%20720p-VOD-Rental%202DVD%20DD5.1%20NL%20Subs&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt17490712",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2b38bd5c708ed7ba5af015f818861846e0c1f863&dn=Mortal%20Kombat%20II%20%282026%29%20%5BREPACK%5D%20%5B1080p%5D%20%5BWEBRip%5D%20%5Bx265%5D%20%5B10bit%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1756855",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:d6932573983f48ce852f35da3b65a3af10094f82&dn=Coyote.vs.Acme.2026.1080p.DCPRIP.HEVC.x265.RMTeam&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:e35692d2a048044f6201a6564b436c7aa9fef454&dn=Coyote%20vs.%20Acme%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1797449",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:f0e17814a0d079fd5da0d92732466cdb519be6fe&dn=Mi.primera.boda.2011%20720p&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1817273",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2d3000350e546a9b5f9111bf9e0ba5c1c45cca8e&dn=The.Place.Beyond.The.Pines.2012.1080p.REMUX.ENG.RUS.ITA.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt18259538",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:5e0fb5d079f91918abf0a36389b1448be299f55e&dn=Avatar.The.Legend.of.Aang.The.Last.Airbender.2026.1080p.PMNTP.WEBRip.AAC2.0.H264-%5BLEAK%5D.mp4&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt18270542",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9a7bab8d24c95e1e46f844732798a70268eef43e&dn=Ray%20Gunn%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1840309",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:ed8ca07564a766a4c24da535df3f4ef04afc5005&dn=Divergent%20%282014%29%201080p%20LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt1951264",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:40d0b4bf5a44d73bc7ce64d0d59d2dbdac424a76&dn=The%20Hunger%20Games%3A%20Catching%20Fire%20%282013%29%201080p%20BrRip%20x264%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2056785",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:623844aab906e620576f458505f7a4d3ef7032f4&dn=WildWood%202026%201080p%20WEB-DL%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:c40b644a78c3ef17acf30d384e9badd2c4130f8a&dn=Wildwood%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt22022452",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:d4472ad3b2ab98e2b905ef63f4214da6cdaea3b0&dn=Inside%20Out%202%20%282024%29%20%5B720p%5D%20%5BBluRay%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt22084616",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:26f1ce29e36b0b4b72a1b0974776af082f97fcb0&dn=Spider-Man.Brand.New.Day.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2ee672984434179aa8a7c5d2ebd0a94b38eb2960&dn=Spider-Man%20Brand%20New%20Day%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9d86667f49f42712909c2888d346b37a17c44191&dn=Spider-Man%3A%20Brand%20New%20Day%202026.1080p.HQ%20Pre.Multi.AAC%202.0.x264&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2226417",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:19b73892ea3b1908fd1999b1824e47bdc691d18e&dn=Insidious.Chapter.2.2013.1080p.REMUX.ENG.ITA.HINDI.RUS.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2294629",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:25b4cd46e389e96f80ee42e418cd89d3a65ecd66&dn=Frozen%20%282013%29%20720p%20BrRip%20x264%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt23112594",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 1 (1080p)",
+          "season": 1,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:44985dd5a0a138aa77bf1953f2710d8c265bfeb8&dn=VisionQuest.S01.Complete.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E01 (1080p)",
+          "season": 1,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:e19606c5ef34b6e85302749704786c9a865645a3&dn=VisionQuest%20S01E01%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E03 (1080p)",
+          "season": 1,
+          "episode": 3,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:6f8e991e6648713d7908d412c892a24086f7bd9b&dn=VisionQuest%20S01E03%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E04 (1080p)",
+          "season": 1,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:f5db9af9b1057450deb7cfcadb7e1a000c5f7641&dn=VisionQuest%20S01E04%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E05 (1080p)",
+          "season": 1,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:e34377575376be255a29885a9adb66afa0a585e2&dn=VisionQuest%20S01E05%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E06 (1080p)",
+          "season": 1,
+          "episode": 6,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:b2dda212a9eaa80e23d160f9ee4da4ca249c3683&dn=VisionQuest%20S01E06%20Deadlock%201080p%20DSNP%20WEB-DL%20DDP5%201%20Atmos%20H%20264-RAWR&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E07 (1080p)",
+          "season": 1,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:1fbb803673601b45ec1a39e02015350b666a072b&dn=VisionQuest%20S01E07%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E08 (1080p)",
+          "season": 1,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:e46688f68378c301d31e2ec386dba76833cf2e6a&dn=VisionQuest%20S01E08%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2321555",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2f1c1c3132665a590a5655b174e3462a8e333278&dn=The%20Cat%20in%20the%20Hat%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2322441",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:190fcf165195da110a075e422d758e63d54711cc&dn=Fifty%20Shades%20of%20Grey%202015%20720p%20BRRip%20x264%20GREEK%20SUBS.mkv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2395427",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:92b4d5ea2d21bc2692a2cb1e5b9fbecd489863ec&dn=Avengers%3A%20Age%20of%20Ultron%20%282015%29%201080p%20BrRip%20x264%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt26217118",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S06E01 (1080p)",
+          "season": 6,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:8e4595e29bc9338d9fbf8a46ce3f4d76c16be28c&dn=Only%20Murders%20in%20the%20Building%20S06E01%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S06E02 (1080p)",
+          "season": 6,
+          "episode": 2,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:0650af1106c64e1c940af89095d3e2119bfa99e4&dn=Only%20Murders%20in%20the%20Building%20S06E02%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S06E03 (1080p)",
+          "season": 6,
+          "episode": 3,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:29045698b6d100a8c2980aab3a23b25b86b96ed2&dn=Only%20Murders%20in%20the%20Building%20S06E03%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S06E04 (1080p)",
+          "season": 6,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:111916b52c224e129f376d0e7d3e6384f3fb33b4&dn=Only%20Murders%20in%20the%20Building%20S06E04%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S06E05 (1080p)",
+          "season": 6,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:78fed1c39a4ea36cc1d97f743027481ab4cfe8cf&dn=Only%20Murders%20in%20the%20Building%20S06E05%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S06E05 (1080p)",
+          "season": 6,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:d476f905e8b09abb54dd2a891a4e7b24ac875c35&dn=Only%20Murders%20in%20the%20Building%20S06E05%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt26443597",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:36a7522598abf7cab88eedff4bd3209adf1cb8d6&dn=Zootopia%202%20%282025%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt26545992",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S01E02 (1080p)",
+          "season": 1,
+          "episode": 2,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:353ccd77003dc8c5456950d27ac2b150e765c6d3&dn=Lanterns%202026%20S01E02%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E04 (1080p)",
+          "season": 1,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:4b4c023230262b9c199e2fd508988ddf17e883ef&dn=Lanterns%202026%20S01E04%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E05 (1080p)",
+          "season": 1,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:af0d933c674c3182f2c8fc2eb4da4fb913eeb8e8&dn=Lanterns%202026%20S01E05%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E08 (1080p)",
+          "season": 1,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:44f42ad9317adf72ec3564a85e4165a1d8836a8e&dn=Lanterns%202026%20S01E08%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt26598805",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S01E01 (1080p)",
+          "season": 1,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:92b1aa7626d79fed645ea403ce841f0d244eec20&dn=Nocturne%202026%20S01E01%20Lazarus%20Come%20Forth%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E08 (1080p)",
+          "season": 1,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:bc779fa972598aac7d8ea252a8a7eedd32c5a884&dn=Nocturne%202026%20S01E08%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E09 (1080p)",
+          "season": 1,
+          "episode": 9,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:0fcdd60041c734b276c0d8ba931562aea2270ff6&dn=Nocturne%202026%20S01E09%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E09 (1080p)",
+          "season": 1,
+          "episode": 9,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:d58ca908ebb87829a3351f6e3087b3198620a066&dn=Nocturne%202026%20S01E09%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E10 (1080p)",
+          "season": 1,
+          "episode": 10,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:e0bb3806c750a34faf6a561d3471d7ce8207cf15&dn=Nocturne%202026%20S01E10%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt26657236",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:18badf35b4622f33e1bdbbcf8c323ce28a6dd5b9&dn=Backrooms%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt27165187",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:ad3977cbe60b6ba212b5fce2cbb7fde3ba96572f&dn=The.End.of.Oak.Street.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt27369017",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:1f2aade9b21e75825ffee861e02da73ddfe0dffd&dn=Hope.2026.1080p.WEBRip.Korean.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt27543632",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:1a239bff1f6a041df82ba9c471bf569d65ed1d15&dn=The.Housemaid.2025.1080p.WEBRip.AAC5.1.10bits.x265-Rapta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt27681354",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2a931491ac8428179b91e51391a8b295ea7c8cee&dn=In%20the%20Grey%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt28014327",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:12c2a136643342c0bd20609d3ca247d91226d84c&dn=Mayday%202026%201080p%20WEB-DL%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2820852",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:9dce35c68f52e8ea194f1d54444e6e211f5d7280&dn=Fast.and.Furious.7.2015.HC.720p.HDTV.1GB.MkvCage.mkv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt28498219",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:d9576d609ba38bd6f4456b8d3b369741d5acc144&dn=Matchbox%20The%20Movie%202026%201080p%20WEB-DL%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2861424",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S09E03 (1080p)",
+          "season": 9,
+          "episode": 3,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:bc0ca0b284bf7c490c53ec1da50176974a600d0d&dn=Rick%20and%20Morty%20S09E03%20Rick%20Fu%20Hustle%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-playWEB&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S09E04 (1080p)",
+          "season": 9,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:a55fc0d9e08a5e5889c37a242198de2fcccb40d9&dn=Rick%20and%20Morty%20S09E04%201080p%20WEB%20h264-EDITH&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S09E06 (1080p)",
+          "season": 9,
+          "episode": 6,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:ba0d34b1b7fe28fae6c5bc076408e2316861d5ff&dn=Rick%20and%20Morty%20S09E06%201080p%20WEB%20h264-EDITH&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S09E07 (1080p)",
+          "season": 9,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:4d462803ae3581e650abc1da3c03ea1aa367e2f5&dn=Rick%20and%20Morty%20S09E07%201080p%20WEB%20h264-EDITH&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S09E08 (1080p)",
+          "season": 9,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:a20db864aa3a28fa79f6f0815ba13c64132aa55c&dn=Rick%20and%20Morty%20S09E08%201080p%20WEB%20h264-EDITH&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S09E09 (1080p)",
+          "season": 9,
+          "episode": 9,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:185dc816c5c21efa21dceb855de30415be3c929b&dn=Rick%20and%20Morty%20S09E09%201080p%20WEB%20h264-EDITH&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S09E10 (1080p)",
+          "season": 9,
+          "episode": 10,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:27cf2c9ca13de0b4cebdf07df1369fab2e68e238&dn=Rick%20and%20Morty%20S09E10%20Field%20of%20Dreams%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-FLUX&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt28650488",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6cabe9943d9642d8253d38d9d5d41743f79d8ed1&dn=The%20Super%20Mario%20Galaxy%20Movie%202026%201080p%20Webrip%20HEVC%20x265-RMTeam&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2911666",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:4d4a27757d272116fe5aa1f5ce8711f48f6dfc0e&dn=John%20Wick%202014%201080p%20BluRay%20Hindi%20English%20DD%205.1%20-%20LOKI%20-%20M2Tv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt29355505",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:c18dd85606c6b19517cf4a7909a321c49ff721d1&dn=Toy%20Story%205%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt29611136",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2660fb9faf3dfde1cb647e6c1b934d070e988a21&dn=Wicker.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt2963974",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:9f8f944c59006863f899f0b09f3c79d355a3d59c&dn=M%20Cream%20%282014%29%20720p%20%28English%29%20DVDRip%20x264%20AC3%20Encoded%20By-Rishi&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt30144839",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:74fa03eb883c54727e555dc24782e175477f6513&dn=One%20Battle%20After%20Another%20%282025%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt30825738",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2df7b799a97eff471a76738f661797e5ac7b4431&dn=The%20Mandalorian%20and%20Grogu%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt31322085",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S01E08 (720p)",
+          "season": 1,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:147e553ad8bbeec74590a7de97c455e879b08049&dn=Sherlock.and.Daughter.S01E08.The.Last.Dance.720p.AMZN.H.264.mp4&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt31349844",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:115dd06d80fc0581b1f3b3926caac10aa5749df4&dn=Runner%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt31510819",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 1 (1080p)",
+          "season": 1,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:abcaa28b7d8c96562e8c43d21cfb4693ed89e139&dn=Mobland%202025%20S01%201080p%20BluRay%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "Season 2 (1080p)",
+          "season": 2,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:751d9696ff75845d985d5792ccc891738639d697&dn=MobLand.S02.Complete.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E06 (1080p)",
+          "season": 2,
+          "episode": 6,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:1d9a5a93ba0a4504088b8d5c87906bdbf028203e&dn=MobLand%20S02E06%20A%20Different%20Corner%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-RAWR&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E07 (1080p)",
+          "season": 2,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:706438c0915987c0372c44860b91ea1c3c5a623d&dn=MobLand%20S02E07%20Ace%20of%20Spades%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-RAWR&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E08 (1080p)",
+          "season": 2,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:2a83d51f75b806403da0520a7f4c757c79c0552f&dn=MobLand%20S02E08%20We%20Dont%20Talk%20Anymore%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-RAWR&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E10 (1080p)",
+          "season": 2,
+          "episode": 10,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:471a48cc10b587b44817b7867685d1edc614b411&dn=MobLand%20S02E10%20The%20Queen%20is%20Dead%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-RAWR&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt31710249",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S02E09 (1080p)",
+          "season": 2,
+          "episode": 9,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:4f6955b7c02edae7062600eceeadbda735a6f650&dn=Stick%20S02E09%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt3195644",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:27c89759e10cb79582e0d51412cb61eef0b1ef39&dn=Insidious.Chapter.3.1080p.REMUX.ENG.RUS.HUN.TUR.POL.CZE.ITA.HINDI.And.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt32093575",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:8d4650bf10b8c8b0c3403f304877ef25f8c41604&dn=Scary%20Movie%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt32261958",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:074432d425b663a2a39d6447b82a301606746de2&dn=Verity%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt32273171",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:f64c7e3c039b74c41bc1ed43b4c60162e4baaee2&dn=The%20Death%20of%20Robin%20Hood%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt32333324",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:e50ccb005cd4ab1a78390508f0e606f9ed0cb571&dn=Batman.Knightfall.Part.1.Knightfall.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt32338669",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:4da79acb4858ae69210051b90bfcc5f3585b4d4f&dn=Mutiny%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt32375763",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S01E07 (1080p)",
+          "season": 1,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:75af9410f9371a2ae9a4a59186275925a9e4ec7a&dn=12%2012%2012%20S01E07%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt32565993",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:ba9a0f1dda122eac853f98bb0fe61589a516b643&dn=The.Sheep.Detectives.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt32916440",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:e587d7892fe197ee1678fd839ecb111f26346b05&dn=Marty%20Supreme%20%282025%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt33043892",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S02E01 (1080p)",
+          "season": 2,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:8c132db0fd1345a5e9166a66dfeb7e21e6faebcf&dn=Dexter%20Resurrection%20S02E01%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E02 (1080p)",
+          "season": 2,
+          "episode": 2,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:377cd2f1e970595d4d2a93d28de17d061e6eb3bd&dn=Dexter%20Resurrection%20S02E02%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E03 (1080p)",
+          "season": 2,
+          "episode": 3,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:b196c1d6d186f3ea0c52d3d708f5d81030f0b967&dn=Dexter%20Resurrection%20S02E03%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E04 (1080p)",
+          "season": 2,
+          "episode": 4,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:f8c52c51a997a073da758f7e5066ab8ee8cf663d&dn=Dexter%20Resurrection%20S02E04%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E05 (1080p)",
+          "season": 2,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:dafad75a0719c3eda6246d927cf79a6ab681f8bb&dn=Dexter%20Resurrection%20S02E05%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E06 (1080p)",
+          "season": 2,
+          "episode": 6,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:f3b6449c617a56c1e731f5c7278d31074b7522ea&dn=Dexter%20Resurrection%20S02E06%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E07 (1080p)",
+          "season": 2,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:03bfd270ec852e0bbd12e9aed83e70381a8a465d&dn=Dexter%20Resurrection%20S02E07%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E07 (1080p)",
+          "season": 2,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:e88058dece4c9c5f677f9ff8d01a70801f57941b&dn=Dexter%20Resurrection%20S02E07%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E08 (1080p)",
+          "season": 2,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:3e25ad2ee6e5751bb2b9b47d7b9c64fd2e8852bb&dn=Dexter%20Resurrection%20S02E08%201080p%20HEVC%20x265-MeGusta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S02E08 (1080p)",
+          "season": 2,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:d0629e58102cd78ae6887a965fece99a20a49bdb&dn=Dexter%20Resurrection%20S02E08%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt33071426",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:bdf5de1ebe2206f3370f0c68dc7e9e1beab23915&dn=The%20Drama%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt33332385",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 1 (1080p)",
+          "season": 1,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:f610976a4b029f12e9f51709e18ebd3998abbf30&dn=Widows.Bay.S01.Complete.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt33612209",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:b4377cc6a417fb1eaba404118c8f031a12027653&dn=The%20Devil%20Wears%20Prada%202%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt33764258",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:27dafe2828036f091d63293dce0db0bb148c5172&dn=The%20Odyssey%20%282026%29%20%5B1080p%5D%20%5BBluRay%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:48aeb057454aafacaa00614aa6be73ac7cc29cbb&dn=The.Odyssey.2026.1080p.TELESYNC.HEVC.AAC2.0-SPLiCE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:51090985c585df1a327817b37e9e8f0444c69279&dn=The%20Odyssey%202026%201080p%20AMZN%20WEB-DL%20DDP5%201%20H%20264-Kitsune&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9bf23413ddf666f683c1aea285fe8839d97eac2f&dn=The%20Odyssey%20%282026%29%20%5B1080p%5D%20%5BBluRay%5D%20%5Bx265%5D%20%5B10bit%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:b6d0745446fb127d45e5dfd5273e0c380ce2e6a9&dn=The%20Odyssey%202026%201080p%20BluRay%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt34206385",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6052e5b11cad862a6381308e0a8bb87830d248fb&dn=Primetime%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:ce8bb595085300d7f1eec332a97b8d809a6be224&dn=Primetime.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt34385135",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6345315a91a4e2ea348a2c1cafdbb9441c84c22c&dn=Colony.2026.1080p.Korean.WEBRip.10bit.AAC2.0.x265-FaS&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:82bc3519c5b75fe20bd1336ef3f273fca566a642&dn=Colony.2026.720p.WEB-DL.x264.Eng.YG%E2%AD%90&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt34385689",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:84afc7ff0c452bd5188ee1d73b2dac2a7f51d174&dn=Paper%20Tiger%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt34890576",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:95cb682b4a2557850dff2e1da923dfb7405f0db2&dn=Clayface.2026.1080p.REPACK.WEB-DL.AAC5.1.H.264-DUDU&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9bd554b0c33225476d059e6cac0c1880da7e852c&dn=Clayface.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt35298123",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:c27ac0cf1286eedbbbb66998c11daa3985e00b6e&dn=Teenage.Sex.and.Death.at.Camp.Miasma.2026.1080p.WEBRip.10Bit.AAC.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt35538033",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6dd5d8817d0f06280390d634c82b39d787c1838b&dn=Resident.Evil.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:c057f11053409149b355c0d54d965610afa89154&dn=Resident%20Evil%202026%20REPACK%201080p%20AMZN%20WEB-DL%20DDP5%201%20Atmos%20H%20264-Kitsune&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt35854736",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S01E02 (1080p)",
+          "season": 1,
+          "episode": 2,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:27bcf6ed2f75e1e3da57a8fb40cde153c6f3a34e&dn=Avatar%20Seven%20Havens%20S01E02%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E07 (1080p)",
+          "season": 1,
+          "episode": 7,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:0e10c5552cc47345972c500fefe84e746c396bb1&dn=Avatar%20Seven%20Havens%20S01E07%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E08 (1080p)",
+          "season": 1,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:c86219e58655481a25725db0b7eb63cd10959f74&dn=Avatar%20Seven%20Havens%20S01E08%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E09 (1080p)",
+          "season": 1,
+          "episode": 9,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:c9e7a25d34555cc4a978e40d3103aa2b5ee4b0b8&dn=Avatar%20Seven%20Havens%20S01E09%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E10 (1080p)",
+          "season": 1,
+          "episode": 10,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:77944a86c6d1c9d66b50331f3edc036486bdc3b7&dn=Avatar%20Seven%20Havens%20S01E10%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E11 (1080p)",
+          "season": 1,
+          "episode": 11,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:eab42bc99049dd581a0af9dc381fcab94718ef49&dn=Avatar%20Seven%20Havens%20S01E11%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E12 (1080p)",
+          "season": 1,
+          "episode": 12,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:abd6f289aa116f6137d9c2dd94b04668f359896a&dn=Avatar%20Seven%20Havens%20S01E12%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S01E13 (1080p)",
+          "season": 1,
+          "episode": 13,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:7927e44f6c15af41c3e7d6eb18539c9d5ebea070&dn=Avatar%20Seven%20Havens%20S01E13%201080p%20WEB%20h264-GRACE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt35866986",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:01e72672c60324e4656a6d6f4d758285558a65ea&dn=How.to.Rob.a.Bank.2026.1080p.WEBRip.AAC5.1.10bits.x265-Rapta&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt36408401",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:32dd6510c20ee00bd812af5cdc65d928d8b1d56c&dn=The%20Further%20Mis-Adventures%20of%20Cliff%20Booth%20Movie%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:1f1ad2bf27509a92704f0423e6477261770cf08a&dn=The%20Further%20Mis-Adventures%20of%20Cliff%20Booth%20Movie%20%282026%29%20%5B720p%5D%20%5BWEBRip%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt36583977",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:c60bbf6976770eb941e1160ee17427fb7ca58714&dn=Forgotten%20Island%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt36586020",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:8db58cd46e818832035690bccbadaf9a577b0306&dn=Other%20Mommy%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt37196475",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S01E01 (1080p)",
+          "season": 1,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:459663e5bb1a747efd92d7e07a959dc3e81944d2&dn=Frisco%20King%20S01E01%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt37281055",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:901e30d2de768a983e203e36d7829001339fdd7a&dn=Buddy.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt37287335",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:62819469c03cdbe23c80a3872f0ef5048203c96d&dn=Obsession%202026%201080p%20WEB-DL%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:69e81483386084cb786d5b9e3e9692de72a446c5&dn=Obsession%20%282025%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:afa1047f19870e4a75a8603037fd0fb11bdfdce0&dn=Obsession.2026.1080p.AMZN.WEB-DL.DDP5.1.H264.MP4-BTM&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt37510326",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:0c8cb155434026f851a20e711d32402a7a9b0966&dn=The.Social.Reckoning.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt3774114",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:c363b73635230623afe19749178601ef1ec7492f&dn=Snowden.2016.1080p.REMUX.ENG.FRE.ITA.TUR.RUS.And.ESP&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt38058097",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6a4a4bb7e1f5b94213ea1882a361c4875c9120c5&dn=Club%20Kid%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:d7fdc94abffa8ac3a100430d59e243f7f29d756e&dn=Club.Kid.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt38773219",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:458a9be13eb0d317d7d48ef4ca07d1ae170b21db&dn=Ebenezer.2026.HC.1080p.WEB-DL.AAC5.1.H.264-DUDU&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt38807532",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:cd87e0e51c6169b6cc3be0a674be019d1ce09bc6&dn=Batman.Knightfall.Part.2.Knightquest.2026.1080p.Bluray.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt4154756",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:866bdcfa006930a718adbc21d8cae1f2c7f9d8b3&dn=Avengers.Infinity.War.2018.1080p.BRRip.x264-MP4&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt4154796",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:223f7484d326ad8efd3cf1e548ded524833cb77e&dn=Avengers.Endgame.2019.1080p.BRRip.x264-MP4&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt4288316",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:89599bf4dc369a3a8eca26411c5ccf922d78b486&dn=Interstellar%20%282014%29%20%282014%29%201080p%20BrRip%20x264%20-%20YIFY&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt4406178",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S04E08 (1080p)",
+          "season": 4,
+          "episode": 8,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:9c7d67a5d5058a356c73406ef6ba50a2b0e5af44&dn=The%20Gilded%20Age%20S04E08%201080p%20WEB%20h264-ETHEL&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt4430136",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:9bc4ad74ed5bd3cb556494d08463c42da5e699db&dn=Pyaar%20Ka%20Punchnama%202%20%28%202015%20%29%20Hindi%20720p%20DvDRip%20x264%20AAC%20%7B%20TaRa&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt44766123",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:fee18c18b2b71b767d5615321ba42003e5647fe8&dn=NAZA%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt4495098",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:62ad2cf60760d986c5d825393b77eff8ab332e35&dn=Gran.Turismo.2023.1080p.REMUX.ENG.RUS.UKR.HINDI.ITA.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt45368240",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:16e9a89990161251b6a86d7c37abdbb793bf7680&dn=You.Can.See.Everything.2026.REPACK2.1080p.AMZN.WEB-DL.DDP5.1.Atmos.H.264-CHORTLE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:cd59b1f9163c7815477c1cc9340389ab0d82c934&dn=You.Can.See.Everything.2026.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt4729430",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:806d709ab276772c415193b783b44663d4369267&dn=Klaus%20%282019%29%20%5BWEBRip%5D%20%5B1080p%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5013056",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:59da3d4d875da911cf720cbbcb8c9bbb7d559e43&dn=Dunkirk.2017.1080p.REMUX.ENG.RUS.CZE.CHI.HUN.POL.THAI.TUR.ITA.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5557976",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:00501a27e84615f3f003dc8c525c1ccbd574ed2b&dn=Do.Not.Resist.2016.DOCU.720p&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5726086",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:326916b44e32f777df7a579cde210407657471ac&dn=Insidious.The.Last.Key.2018.1080p.REMUX.ENG.RUS.FRE.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5799756",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:73527e34cda0a11f85a5383725cfa5b30c8f6d2c&dn=For%20the%20Birds%20%282000%29%20720p%20BrRip%20x264%20-%20Wifi&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5848272",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:6fbf1f736a5677643077b8c61a8e79314d555278&dn=Ralph.Breaks.The.Internet.1080p.REMUX.ENG.And.ESP.LATINO&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5875444",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 1 (1080p)",
+          "season": 1,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:842dfb27dcc4f3af7a478cf68154bb2ad0d8ae7c&dn=Slow%20Horses%20S01%201080p%20WEBRip%20x265&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5941692",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9cb44ac592e0c8d90f52fcba1038ad9fa42a8886&dn=Miss.Bala.2019.1080p.REMUX.ENG.LATINO.DTS-HD.Master.DDP5.1.MKV-BEN.THE.MEN&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5950044",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:9d2f51979c96b5b204090b331e1979a73202650d&dn=Superman%202025%201080p%20WEB-DL%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5954088",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:201e6b1408eb5d9dbeab7d2eeae35f5ab55a6656&dn=Commando%202%20%282017%29%20Hindi%20720p%20DVDRip%20x264%20AAC%20ESubs%20-%20Downloadhub&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:925e37f997886d04ac88fffa74445b34f20b4214&dn=Commando%202%20%282017%29%20720p%20DVDRip%20HEVC%20600MB%20ESubs%20-%20Downloadhub&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt5979872",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 14 (720p)",
+          "season": 14,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:2218383b8b7b9e32e117e9e7a0e2040ad9f9c494&dn=Bleach%20Season%2014%20Ep%20266-290%20720p%20Dub%20%28PART%201%29&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt6170954",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:5a0a238076a5cd024ef725cd3c03eabf0f624df3&dn=Naam%20Shabana%20%282017%29%20720p%20Hindi%20DVDRip%20x264%20AAC%20By-RishiBhai&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt6263850",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:87a2d22eb879593b48b3d3ee6828f56e2bfb4415&dn=Deadpool.and.Wolverine.2024.1080p.AMZN.WEBRip.1400MB.DD5.1.x264-&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt6836936",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "720p",
+          "magnet": "magnet:?xt=urn:btih:d53fd1ab367379d4ae179df213c1186a163126e2&dn=Saaho%202019%20Hindi%20720p%20Pre-DVD%20Rip%20X264%20AAC%20%7B%20TaRa%20%7D.mkv&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt6906292",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:329441aa5927c8ddcf0a21e87879ecbe25f3f430&dn=Retribution.2023.1080p.REMUX.ENG.ESP.LATINO.DTS-HD.Master&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt7526136",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:d8c8ae70a629cf3d98318761670fc1882b4af577&dn=Heart%20of%20the%20Beast%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:fd297658cfce992f8b29f808fdf5a37b1a4f76e4&dn=Heart%20of%20the%20Beast%202026%201080p%20WEB-DL%20HEVC%20x265%205.1%20BONE&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt7631058",
+      "type": "series",
+      "streams": [
+        {
+          "label": "S03E01 (1080p)",
+          "season": 3,
+          "episode": 1,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:aea6332ea2ca8223ee31261fbdb60c4d7159c206&dn=The%20Lord%20of%20the%20Rings%20The%20Rings%20of%20Power%20S03E01%20Marn%C3%BBkh%201080p%20AMZN%20WEB-DL%20DDP5%201%20Atmos%20H%20264-playWEB&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S03E02 (1080p)",
+          "season": 3,
+          "episode": 2,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:3dcb81193e85f33590d247b801d8787d96e35703&dn=The%20Lord%20of%20the%20Rings%20The%20Rings%20of%20Power%20S03E02%20The%20Gift%20of%20Men%201080p%20AMZN%20WEB-DL%20DDP5%201%20Atmos%20H%20264-play&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S03E03 (1080p)",
+          "season": 3,
+          "episode": 3,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:2c88652029d95572b374b39e60c548b99fd2ed90&dn=The%20Lord%20of%20the%20Rings%20The%20Rings%20of%20Power%20S03E03%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S03E05 (1080p)",
+          "season": 3,
+          "episode": 5,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:0aea78af42a331c149db31fce307a3cb15b4a92c&dn=The%20Lord%20of%20the%20Rings%20The%20Rings%20of%20Power%20S03E05%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "S03E06 (1080p)",
+          "season": 3,
+          "episode": 6,
+          "is_season_pack": false,
+          "magnet": "magnet:?xt=urn:btih:b055fe876eafc39cc91c5e806c0a1615ec14645e&dn=The%20Lord%20of%20the%20Rings%20The%20Rings%20of%20Power%20S03E06%201080p%20WEB%20H264-CAKES&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt8814476",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:2d3858fa66ae5c771a76e142b8951368d485aa3a&dn=Supergirl%20%282026%29%20%5B1080p%5D%20%5BWEBRip%5D%20%5B5.1%5D&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt9105014",
+      "type": "movie",
+      "streams": [
+        {
+          "label": "1080p",
+          "magnet": "magnet:?xt=urn:btih:48252a7199c505e392acfd14f130a5bcced4571d&dn=Notebook.2004.1080p.REMUX.ENG.RUS.GER.LATINO.TrueHD-BEN.THE.MEN&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt9140554",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 1 (1080p)",
+          "season": 1,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:ed1efc7c44b2921b5f365d296ce7475954ae080f&dn=Loki%20%282021%29%20Season%201%20S01%20%281080p%20BluRay%20x265%20HEVC%2010bit%20EAC3%205.1%20Silence%29&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "Season 2 (1080p)",
+          "season": 2,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:13d6ecac6c82d8bda7e2f8d6a96223005263d6c6&dn=Loki%20%282021%29%20Season%202%20S02%20%281080p%20DSNP%20WEB-DL%20x265%20HEVC%2010bit%20EAC3%205.1%20Silence%29&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    },
+    {
+      "imdb_id": "tt9813792",
+      "type": "series",
+      "streams": [
+        {
+          "label": "Season 1 (1080p)",
+          "season": 1,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:4b2239b808393a1df17492d9243b4e55aad3ac26&dn=From%20%282022%29%20Season%201%20S01%20%281080p%20AMZN%20WEB-DL%20x265%20HEVC%2010bit%20EAC3&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "Season 2 (1080p)",
+          "season": 2,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:6693f3e4d2ff3b47b51877b845ecd457db7eb574&dn=From%20%282022%29%20Season%202%20S02%20%281080p%20AMZN%20WEB-DL%20x265%20HEVC%2010bit%20EAC3%205.1%20t3nzin%29&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        },
+        {
+          "label": "Season 4 (1080p)",
+          "season": 4,
+          "episode": null,
+          "is_season_pack": true,
+          "magnet": "magnet:?xt=urn:btih:bc6c4dccfaa98ef1076829ad6af40ff16166dcb5&dn=From.S04.Complete.1080p.WEBRip.10Bit.DDP5.1.x265-NeoNoir&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.demonii.com:1337/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://exodus.desync.com:6969/announce"
+        }
+      ]
+    }
+  ]
 }

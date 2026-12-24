@@ -19,9 +19,9 @@ import java.util.concurrent.TimeUnit
  */
 object CatalogRepository {
 
-    /** Change OWNER and REPO after you push the repository. */
+    /** Catalog delivered from GitHub Raw by the crawler workflow. */
     const val CATALOG_URL =
-        "https://raw.githubusercontent.com/OWNER/REPO/main/admin-scraper/catalog.json"
+        "https://raw.githubusercontent.com/dot-Ali/StreamTOR/main/admin-scraper/catalog.json"
 
     private const val MOVIE_META_URL = "https://v3-cinemeta.strem.io/meta/movie/%s.json"
     private const val SERIES_META_URL = "https://v3-cinemeta.strem.io/meta/series/%s.json"
