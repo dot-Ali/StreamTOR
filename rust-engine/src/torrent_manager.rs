@@ -16,7 +16,9 @@ use std::time::{Duration, Instant};
 
 use anyhow::{anyhow, Result};
 use librqbit::api::TorrentIdOrHash;
-use librqbit::{AddTorrent, AddTorrentOptions, ManagedTorrent, Session, SessionOptions};
+use librqbit::{
+    AddTorrent, AddTorrentOptions, DhtSessionConfig, ManagedTorrent, Session, SessionOptions,
+};
 use tokio::runtime::Runtime;
 
 use crate::http_server::{self, SharedTorrent};
@@ -89,6 +91,12 @@ impl TorrentEngine {
         opts.ratelimits.upload_bps = NonZeroU32::new(UPLOAD_LIMIT_BPS);
         opts.disable_local_service_discovery = true;
         opts.persistence = None;
+        // Android has no XDG config folder, so the default persistent DHT
+        // fails with "error initializing persistent DHT". Use a plain DHT.
+        opts.dht = Some(DhtSessionConfig {
+            persistence: None,
+            ..Default::default()
+        });
         opts.fastresume = false;
         opts.client_name_and_version = Some("StreamTOR/1.0".to_string());
 
