@@ -70,6 +70,8 @@ fun HomeScreen(
             error != null -> Column {
                 Text("Cannot load the catalog.", color = TextPrimary)
                 Text(error, color = TextSecondary)
+                Spacer(Modifier.height(12.dp))
+                Text("App version ${com.app.streamer.BuildConfig.VERSION_NAME}", color = TextSecondary)
             }
             movies.isEmpty() && series.isEmpty() -> Text(
                 "The catalog is empty. Run the update-catalog action first.",

@@ -19,9 +19,14 @@ import java.util.concurrent.TimeUnit
  */
 object CatalogRepository {
 
-    /** Catalog delivered from GitHub Raw by the crawler workflow. */
-    const val CATALOG_URL =
-        "https://raw.githubusercontent.com/dot-Ali/StreamTOR/main/admin-scraper/catalog.json"
+    /**
+     * Catalog written by the crawler workflow. Tried in this order, because some
+     * networks block raw.githubusercontent.com. jsDelivr mirrors the same file.
+     */
+    val CATALOG_URLS = listOf(
+        "https://raw.githubusercontent.com/dot-Ali/StreamTOR/main/admin-scraper/catalog.json",
+        "https://cdn.jsdelivr.net/gh/dot-Ali/StreamTOR@main/admin-scraper/catalog.json",
+    )
 
     private const val MOVIE_META_URL = "https://v3-cinemeta.strem.io/meta/movie/%s.json"
     private const val SERIES_META_URL = "https://v3-cinemeta.strem.io/meta/series/%s.json"
@@ -55,7 +60,7 @@ object CatalogRepository {
         }
 
         val text = try {
-            fetchText(clientFor(context), CATALOG_URL)
+            fetchCatalog(clientFor(context))
         } catch (error: IOException) {
             if (cached.exists()) return@withContext parseCatalog(cached.readText())
             throw error
@@ -79,6 +84,19 @@ object CatalogRepository {
             return@withContext null
         }
         parseMeta(text, imdbId, type)?.also { metaMemory[key] = it }
+    }
+
+    /** Tries every catalog URL and reports each failure, so the TV shows why. */
+    private fun fetchCatalog(client: OkHttpClient): String {
+        val failures = ArrayList<String>()
+        for (url in CATALOG_URLS) {
+            try {
+                return fetchText(client, url)
+            } catch (error: IOException) {
+                failures.add(error.message ?: "failed: $url")
+            }
+        }
+        throw IOException(failures.joinToString("\n"))
     }
 
     private fun fetchText(client: OkHttpClient, url: String): String {
